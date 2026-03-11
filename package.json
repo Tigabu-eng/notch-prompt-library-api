@@ -1,0 +1,37 @@
+{
+  "name": "notch-prompt-library-api",
+  "version": "1.0.0",
+  "description": "Node.js API service for a Custom GPT Action to save and retrieve reusable prompts from Google Sheets.",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "lint": "node -e \"console.log('No lint configured')\""
+  },
+  "keywords": [
+    "openai",
+    "custom-gpt",
+    "gpt-actions",
+    "google-sheets",
+    "express"
+  ],
+  "author": "OpenAI",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "googleapis": "^144.0.0",
+    "helmet": "^8.0.0",
+    "http-errors": "^2.0.0",
+    "morgan": "^1.10.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
